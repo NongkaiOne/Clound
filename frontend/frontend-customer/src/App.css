@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body {
+  height: 100%;
+  background: #ddd;
+  font-family: 'Inter', -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  width: 390px;
+  min-height: 100vh;
+  margin: 0 auto;
+  background: #F0EEEE;
+  position: relative;
+  overflow-x: hidden;
+  box-shadow: 0 0 40px rgba(0,0,0,0.2);
+}
+
+button, input { font-family: 'Inter', inherit; }
+::-webkit-scrollbar { display: none; }
+
+@media (max-width: 390px) {
+  #root { width: 100%; box-shadow: none; }
+}
